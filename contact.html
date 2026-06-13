@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Mzdane</title>
+  <meta name="description" content="Contact Zidane — open to software engineering and data science opportunities.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tw.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="contact" class="bg-paper text-ink antialiased h-screen overflow-hidden flex flex-col">
+
+  <!-- VIEW: navigation -->
+  <header class="shrink-0 border-b border-line bg-paper">
+    <nav class="mx-auto max-w-6xl w-full flex items-center justify-between px-6 py-4" aria-label="Main navigation">
+      <a href="index.html" id="nav-brand" class="font-serif text-xl cursor-pointer"></a>
+      <div id="nav-links" class="flex items-center gap-5 md:gap-10 text-[11px] md:text-xs font-medium uppercase tracking-[0.15em] md:tracking-[0.2em] text-mist"></div>
+    </nav>
+  </header>
+
+  <!-- VIEW: contact -->
+  <main class="grow flex flex-col items-center justify-center text-center px-6">
+    <div>
+      <h1 id="contact-title" class="display font-light uppercase"></h1>
+      <p id="contact-open" class="mt-10 text-xs md:text-sm uppercase tracking-[0.3em] text-mist"></p>
+      <a id="contact-email" href="#" class="mt-10 inline-block font-serif italic text-2xl md:text-4xl border-b border-ink pb-2 hover:text-mist hover:border-mist transition-colors duration-200 cursor-pointer"></a>
+      <p id="contact-footer" class="mt-20 text-xs uppercase tracking-[0.2em] text-mist"></p>
+    </div>
+  </main>
+
+  <script src="js/model.js"></script>
+  <script src="js/nav.vm.js"></script>
+  <script src="js/contact.vm.js"></script>
+</body>
+</html>

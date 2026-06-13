@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project | Mzdane</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../js/tw.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="bg-paper text-ink antialiased">
+
+  <!-- VIEW: header -->
+  <header class="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur-sm">
+    <nav class="mx-auto max-w-5xl flex items-center justify-between px-6 py-4" aria-label="Project navigation">
+      <a href="../project.html" class="text-[11px] font-medium uppercase tracking-[0.2em] text-mist hover:text-ink transition-colors duration-200 cursor-pointer">&larr; All Projects</a>
+      <span id="header-title" class="hidden sm:block font-serif text-lg"></span>
+      <span id="header-tag" class="text-[11px] font-medium uppercase tracking-[0.2em] text-mist"></span>
+    </nav>
+  </header>
+
+  <main>
+    <!-- VIEW: hero -->
+    <section id="hero" class="mx-auto max-w-3xl px-6 pt-16 pb-12 text-center"></section>
+
+    <!-- VIEW: sections -->
+    <div id="sections"></div>
+  </main>
+
+  <footer class="border-t border-line">
+    <p id="footer-line" class="mx-auto max-w-5xl px-6 py-4 text-[10px] uppercase tracking-[0.2em] text-mist"></p>
+  </footer>
+
+  <script src="../js/model.js?v=2"></script>
+  <script src="../js/project.vm.js?v=2"></script>
+</body>
+</html>
