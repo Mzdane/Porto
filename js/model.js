@@ -13,9 +13,9 @@ window.PortfolioModel = {
     year: 2026,
     openTo: 'Open to Backend, Full-Stack, and new roles in building applications.',
     socials: [
-      { id: 'github',    label: 'GitHub',    href: 'https://github.com/mzdane' },
-      { id: 'instagram', label: 'Instagram', href: 'https://instagram.com/mzdane' },
-      { id: 'linkedin',  label: 'LinkedIn',  href: 'https://linkedin.com/in/mzdane' },
+      { id: 'github',    label: 'GitHub',    href: 'https://github.com/Mzdane' },
+      { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/mz.danee/' },
+      { id: 'linkedin',  label: 'LinkedIn',  href: 'https://id.linkedin.com/in/muhammadzidanep' },
     ],
   },
 
